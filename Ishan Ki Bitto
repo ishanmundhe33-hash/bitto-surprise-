@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For BITTOO ❤️</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(circle, #350019, #080008);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #ff70ad;
+  text-align: center;
+  font-size: clamp(23px, 6vw, 38px);
+  text-shadow: 0 0 15px #ff0066;
+  animation: glow 1.5s infinite alternate;
+  z-index: 2;
+}
+
+.scene {
+  width: min(94vw, 520px);
+  height: min(115vw, 590px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.petal {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bloom 2s ease-out both,
+             pulse 3s ease-in-out infinite alternate;
+}
+
+.petal text {
+  fill: #ff8fba;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  animation: textGlow 1.5s infinite alternate;
+}
+
+.centerText {
+  fill: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  text-anchor: middle;
+}
+
+@keyframes bloom {
+  from { transform: scale(0); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes pulse {
+  from { filter: drop-shadow(0 0 3px #ff0055); }
+  to { filter: drop-shadow(0 0 12px #ff75a8); }
+}
+
+@keyframes textGlow {
+  from { fill: #ffb4d2; }
+  to { fill: #fff; }
+}
+
+@keyframes glow {
+  to { text-shadow: 0 0 30px #ff0066; }
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  color: #ff4f91;
+  font-size: 22px;
+  animation: float 7s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.subtitle {
+  color: white;
+  text-align: center;
+  font-size: 17px;
+  text-shadow: 0 0 10px pink;
+  margin: 0 10px 25px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🌹 FOR MY BITTTOO 🌹</h1>
+
+<div class="scene">
+<svg viewBox="0 0 500 560">
+
+<defs>
+  <path id="curve1"
+    d="M250 250 C110 130 130 20 250 60 C370 20 390 130 250 250"/>
+  <path id="curve2"
+    d="M250 250 C100 220 75 90 180 75 C280 55 310 180 250 250"/>
+  <path id="curve3"
+    d="M250 250 C400 220 425 90 320 75 C220 55 190 180 250 250"/>
+</defs>
+
+<!-- Outer flower petals -->
+<g class="petal">
+  <ellipse cx="250" cy="145" rx="105" ry="145"
+    fill="#9d003e" stroke="#ff397c" stroke-width="3"/>
+  <text>
+    <textPath href="#curve1" startOffset="5%">
+      I LOVE YOU BITTOO ❤️ I LOVE YOU BITTO ❤️
+    </textPath>
+  </text>
+</g>
+
+<g class="petal">
+  <ellipse cx="160" cy="195" rx="95" ry="125"
+    transform="rotate(-48 160 195)"
+    fill="#c90050" stroke="#ff4b91" stroke-width="3"/>
+  <text>
+    <textPath href="#curve2" startOffset="0%">
+      I LOVE YOU BITTOO ❤️ I LOVE YOU BITTOO
+    </textPath>
+  </text>
+</g>
+
+<g class="petal">
+  <ellipse cx="340" cy="195" rx="95" ry="125"
+    transform="rotate(48 340 195)"
+    fill="#d00055" stroke="#ff4b91" stroke-width="3"/>
+  <text>
+    <textPath href="#curve3" startOffset="0%">
+      I LOVE YOU BITTOO ❤️ I LOVE YOU BITTOO
+    </textPath>
+  </text>
+</g>
+
+<!-- Inner petals -->
+<g class="petal">
+  <ellipse cx="250" cy="225" rx="70" ry="90"
+    fill="#f51d69" stroke="#ff9cbe" stroke-width="3"/>
+  <text x="250" y="185" text-anchor="middle">
+    I LOVE YOU
+  </text>
+  <text x="250" y="200" text-anchor="middle">
+    BITTO❤️
+  </text>
+</g>
+
+<g class="petal">
+  <ellipse cx="250" cy="245" rx="42" ry="55"
+    fill="#ff5c97"/>
+  <text x="250" y="245" text-anchor="middle"
+    class="centerText">LOVE ❤️</text>
+</g>
+
+<!-- Stem -->
+<path d="M250 330 Q240 410 250 510"
+  stroke="#24a34b" stroke-width="9"
+  fill="none" stroke-linecap="round"/>
+
+<!-- Leaves -->
+<path d="M250 400 Q130 330 110 405 Q165 460 250 400"
+  fill="#168b42" stroke="#5bdf80" stroke-width="2"/>
+
+<path d="M250 445 Q365 360 400 425 Q350 490 250 445"
+  fill="#168b42" stroke="#5bdf80" stroke-width="2"/>
+
+<text x="175" y="408" fill="white" font-size="13"
+  transform="rotate(15 175 408)">I LOVE YOU</text>
+
+<text x="320" y="430" fill="white" font-size="13"
+  transform="rotate(-15 320 430)">BITTOO</text>
+
+</svg>
+</div>
+
+<div class="subtitle">
+  You are my favourite person ❤️<br>
+  Forever yours, Bittoo 💗
+</div>
+
+<script>
+function makeHeart() {
+  const h = document.createElement("div");
+  h.className = "heart";
+  h.innerHTML = Math.random() > 0.5 ? "♥️" : "♡";
+  h.style.left = Math.random() * 100 + "vw";
+  h.style.animationDuration = (4 + Math.random() * 4) + "s";
+  document.body.appendChild(h);
+  setTimeout(() => h.remove(), 8000);
+}
+
+setInterval(makeHeart, 350);
+</script>
+
+</body>
+</html>
